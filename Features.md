@@ -38,7 +38,7 @@
 
 1. Users can delete a comment they made
 
-### Likes 
+### Likes (bonus)
 
 * GET:
 
@@ -52,7 +52,7 @@
 
 1. Users can unlike a post
 
-### Favorites
+### Favorites (bonus)
 
 * GET:
 
@@ -65,3 +65,18 @@
 * DELETE:
 
 1. Users can click the heart icon again to remove the post from their favorites
+
+### Search (bonus)
+
+* GET: 
+
+1. Users can search for posts with the use of tags
+
+### AWS (bonus)
+
+* GET, POST, PATCH, DELETE: 
+
+1. All images in the website are managed through AWS
+
+
+
