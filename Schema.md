@@ -1,1 +1,1 @@
-![schema](https://github.com/jondiezv/PicNova/assets/122311212/4da65942-1abb-473a-9e0f-f437476a5482)
+![schema](https://github.com/jondiezv/PicNova/assets/122311212/6aebceda-3bd4-4d53-9304-552c10123ab5)
